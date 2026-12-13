@@ -1,5 +1,5 @@
 // Offline support: the app keeps working without internet once it has been opened.
-const CACHE = 'shared-expenses-v1';
+const CACHE = 'shared-expenses-v2';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './manifest.webmanifest', './icon-192.png'])));
   self.skipWaiting();
